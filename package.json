@@ -1,0 +1,19 @@
+{
+  "name": "divyas-homestay",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler pages deploy dist"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2",
+    "wrangler": "^4.169.0"
+  }
+}
