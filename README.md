@@ -23,6 +23,8 @@ The project is configured for Cloudflare Pages:
 
 For Git deployments, connect the repository and set those values in the Cloudflare Pages dashboard. Cloudflare will automatically use `wrangler.toml`.
 
+If Cloudflare Pages has a deploy command configured, set it to `npx wrangler pages deploy dist --project-name=home-stay` or leave the deploy command blank and use standard Pages build-and-output deployment. Do not configure `npx wrangler deploy` for a Pages-only project; this repository includes a compatible Workers asset configuration as a fallback, but Pages deployment is preferred.
+
 To deploy directly with Wrangler:
 
 ```bash

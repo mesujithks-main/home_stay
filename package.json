@@ -1,5 +1,5 @@
 {
-  "name": "divyas-homestay",
+  "name": "home-stay",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -10,7 +10,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "deploy": "npm run build && wrangler pages deploy dist"
+    "deploy": "npm run build && wrangler pages deploy dist --project-name=home-stay"
   },
   "devDependencies": {
     "vite": "^7.2.2",
